@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+    
+/* Responsive button */
+#button {
+    margin-top: 20px;
+    padding: 10px 1.5rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    border: 1px solid #1e3a8a;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    color: white;
+    background-color: #1e3a8a;
+    transition: background 0.3s;
+}
+#button:hover {
+    background-color: #2563eb;
+}
+.player{
+    position: absolute;
+    /* background: url(./imgi_2_person-3.png); */
+    background-size: cover;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    color: #fff;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(30,58,138,0.15);
+    z-index: 2;
+}
+
+.gk{
+    top:55%;
+    left: 12%;
+}
+
+.lb{
+    top: 25%;
+    left: 28%;
+}
+.cb{
+    top: 55%;
+    left: 28%;
+
+}
+.rb{
+    top: 90%;
+    left: 28%;
+}
+.lcm{
+    top: 25%;
+    left: 49%;
+}
+.rw{
+    top: 55%;
+    left: 49%;
+}
+.cm{
+    top: 90%;
+    left: 49%;
+}
+.rcm{
+    top: 25%;
+    left: 70%;
+}
+.lw{
+    top: 55%;
+    left: 70%;
+}
+.cb2{
+    top: 56%;
+    left: 85%;
+}
+.st{
+    top: 90%;
+    left: 70%;
+
+/* Responsive pitch and player positions */
+@media (max-width: 768px) {
+    .player {
+        width: 20px;
+        height: 20px;
+        font-size: 0.6rem;
+    }
+    .gk { top: 75%; left: 30%; }
+    .lb { top: 60%; left: 35%; }
+    .cb { top: 75%; left: 38%; }
+    .rb { top: 95%; left: 38%; }
+    .lcm { top: 60%; left: 45%; }
+    .rw { top: 95%; left: 45%; }
+    .cm { top: 75%; left: 45%; }
+    .rcm { top: 95%; left: 55%; }
+    .lw { top: 60%; left: 55%; }
+    .cb2 { top: 75%; left: 55%; }
+    .st { top: 75%; left: 62%; }
+}
+
+@media (max-width: 480px) {
+    .player {
+        width: 14px;
+        height: 14px;
+        font-size: 0.5rem;
+    }
+    .gk { top: 78%; left: 28%; }
+    .lb { top: 65%; left: 32%; }
+    .cb { top: 78%; left: 35%; }
+    .rb { top: 98%; left: 35%; }
+    .lcm { top: 65%; left: 42%; }
+    .rw { top: 98%; left: 42%; }
+    .cm { top: 78%; left: 42%; }
+    .rcm { top: 98%; left: 52%; }
+    .lw { top: 65%; left: 52%; }
+    .cb2 { top: 78%; left: 52%; }
+    .st { top: 78%; left: 60%; }
+}
+}
